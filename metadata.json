@@ -1,0 +1,6 @@
+{
+  "name": "Metroplay",
+  "description": "Dark-first music streaming app with live radio, synced lyrics, and personalized mixes",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
